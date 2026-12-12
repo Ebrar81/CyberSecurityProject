@@ -1,0 +1,24 @@
+# Python sanal ortamı
+.venv/
+
+# Python geçici dosyaları
+__pycache__/
+*.pyc
+
+# Jupyter geçici dosyaları
+.ipynb_checkpoints/
+
+# Veri dosyaları
+data/**/*
+!data/**/
+!data/**/.gitkeep
+
+# Büyük dosyalar
+*.csv
+*.parquet
+*.zip
+*.duckdb
+*.duckdb.wal
+
+# Ortam değişkenleri
+.env
