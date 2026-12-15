@@ -22,3 +22,6 @@ data/**/*
 
 # Ortam değişkenleri
 .env
+
+# DuckDB gecici calisma dosyalari
+.tmp/
