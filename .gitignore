@@ -25,4 +25,5 @@ data/**/*
 
 # DuckDB gecici calisma dosyalari
 .tmp/
+
 *.joblib
