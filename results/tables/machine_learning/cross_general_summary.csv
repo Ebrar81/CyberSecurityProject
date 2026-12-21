@@ -1,0 +1,5 @@
+task,model,evaluation,accuracy,selection_metric,selection_metric_value,false_alarms,missed_attacks
+Binary,XGBoost,2017 Within-Dataset,0.9985303181150145,F1-score,0.9959839357429718,24,7
+Binary,XGBoost,2018 Cross-Dataset,0.859319406750285,F1-score,0.13054661918648391,483,120864
+Multiclass,Weighted LightGBM,2017 Within-Dataset,0.9988203489800934,Macro F1,0.9642590006337329,12,12
+Multiclass,Weighted LightGBM,2018 Cross-Dataset,0.8806892418131377,Macro F1,0.3637665427980156,601,102032

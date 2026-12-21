@@ -1,0 +1,10 @@
+attack_family,CICIDS2017,CICIDS2018
+Benign,114941,732597
+Bot,1000,15489
+Brute Force,1000,8596
+DDoS,7024,68383
+DoS,10630,27766
+Heartbleed,11,0
+Infiltration,36,8812
+PortScan,4976,0
+Web Attack,1000,928

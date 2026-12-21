@@ -1,0 +1,26 @@
+﻿Özellik,Kümeler Arası Fark
+Idle Mean,17.511753
+Active Mean,11.627208
+Tot Bwd Pkts,2.315113
+Flow IAT Mean,1.3140686
+Tot Fwd Pkts,1.1684401
+Pkt Len Mean,1.0294224
+Bwd IAT Mean,1.0191171
+Flow IAT Std,0.9705179
+Flow Duration,0.95775664
+Flow Pkts/s,0.8564909
+TotLen Fwd Pkts,0.8383517
+Bwd Pkt Len Mean,0.81228274
+Pkt Len Std,0.7646974
+Fwd Pkt Len Mean,0.74022144
+PSH Flag Cnt,0.69167
+Flow Byts/s,0.6545961
+Bwd Pkts/s,0.59933203
+ACK Flag Cnt,0.5889563
+Down/Up Ratio,0.4887184
+Bwd Pkt Len Min,0.38418952
+Fwd Pkt Len Min,0.35677922
+RST Flag Cnt,0.24079122
+SYN Flag Cnt,0.0597279
+URG Flag Cnt,0.058077943
+FIN Flag Cnt,0.028535714

@@ -26,3 +26,6 @@ data/**/*
 # DuckDB gecici calisma dosyalari
 .tmp/
 *.joblib
+
+# Sonuç tablolarını GitHub'a dahil et
+!results/tables/**/*.csv

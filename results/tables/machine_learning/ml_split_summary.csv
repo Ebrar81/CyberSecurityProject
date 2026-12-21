@@ -1,0 +1,4 @@
+split,record_count,percentage
+Train,702232,70.0
+Validation,150477,15.0
+Test,150480,15.0

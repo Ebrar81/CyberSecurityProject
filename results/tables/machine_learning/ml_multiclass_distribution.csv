@@ -1,0 +1,10 @@
+attack_family,record_count,percentage
+Benign,15447560,84.7545
+DDoS,1374380,7.5407
+DoS,699820,3.8396
+Bot,284258,1.5596
+Brute Force,165818,0.9098
+Infiltration,160640,0.8814
+PortScan,90694,0.4976
+Web Attack,3071,0.0168
+Heartbleed,11,0.0001

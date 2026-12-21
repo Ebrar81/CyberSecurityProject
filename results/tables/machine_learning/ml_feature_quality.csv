@@ -1,0 +1,78 @@
+feature,null_count,non_finite_count,min,max,is_constant
+Dst Port,0.0,0.0,0.0,65535.0,False
+Flow Duration,0.0,0.0,-919011000000.0,120000000.0,False
+Tot Fwd Pkts,0.0,0.0,1.0,309629.0,False
+Tot Bwd Pkts,0.0,0.0,0.0,291922.0,False
+TotLen Fwd Pkts,0.0,0.0,0.0,144391846.0,False
+TotLen Bwd Pkts,0.0,0.0,0.0,655453030.0,False
+Fwd Pkt Len Max,0.0,0.0,0.0,64440.0,False
+Fwd Pkt Len Min,0.0,0.0,0.0,2325.0,False
+Fwd Pkt Len Mean,0.0,0.0,0.0,16529.3138401559,False
+Fwd Pkt Len Std,0.0,0.0,0.0,18401.5827717299,False
+Bwd Pkt Len Max,0.0,0.0,0.0,65160.0,False
+Bwd Pkt Len Min,0.0,0.0,0.0,2896.0,False
+Bwd Pkt Len Mean,0.0,0.0,0.0,33879.28358,False
+Bwd Pkt Len Std,0.0,0.0,0.0,22448.413526582273,False
+Flow Byts/s,0.0,0.0,-261000000.0,2071000000.0,False
+Flow Pkts/s,0.0,0.0,-2000000.0,6000000.0,False
+Flow IAT Mean,0.0,0.0,-828220000000.0,120000000.0,False
+Flow IAT Std,0.0,0.0,0.0,474354474600.909,False
+Flow IAT Max,0.0,0.0,-828220000000.0,979781000000.0,False
+Flow IAT Min,0.0,0.0,-947405000000.0,120000000.0,False
+Fwd IAT Tot,0.0,0.0,-919011000000.0,120000000.0,False
+Fwd IAT Mean,0.0,0.0,-828220000000.0,120000000.0,False
+Fwd IAT Std,0.0,0.0,0.0,474354474600.909,False
+Fwd IAT Max,0.0,0.0,-828220000000.0,979781000000.0,False
+Fwd IAT Min,0.0,0.0,-947405000000.0,120000000.0,False
+Bwd IAT Tot,0.0,0.0,0.0,120000000.0,False
+Bwd IAT Mean,0.0,0.0,0.0,120000000.0,False
+Bwd IAT Std,0.0,0.0,0.0,84837189.5109486,False
+Bwd IAT Max,0.0,0.0,0.0,120000000.0,False
+Bwd IAT Min,0.0,0.0,0.0,120000000.0,False
+Fwd PSH Flags,0.0,0.0,0.0,1.0,False
+Bwd PSH Flags,0.0,0.0,0.0,0.0,True
+Fwd URG Flags,0.0,0.0,0.0,1.0,False
+Bwd URG Flags,0.0,0.0,0.0,0.0,True
+Fwd Header Len,0.0,0.0,-32212234632.0,4644908.0,False
+Bwd Header Len,0.0,0.0,-1073741320.0,5838440.0,False
+Fwd Pkts/s,0.0,0.0,0.0,6000000.0,False
+Bwd Pkts/s,0.0,0.0,0.0,2000000.0,False
+Pkt Len Min,0.0,0.0,0.0,1460.0,False
+Pkt Len Max,0.0,0.0,0.0,65160.0,False
+Pkt Len Mean,0.0,0.0,0.0,17344.98473,False
+Pkt Len Std,0.0,0.0,0.0,22788.28621,False
+Pkt Len Var,0.0,0.0,0.0,519000000.0,False
+FIN Flag Cnt,0.0,0.0,0.0,1.0,False
+SYN Flag Cnt,0.0,0.0,0.0,1.0,False
+RST Flag Cnt,0.0,0.0,0.0,1.0,False
+PSH Flag Cnt,0.0,0.0,0.0,1.0,False
+ACK Flag Cnt,0.0,0.0,0.0,1.0,False
+URG Flag Cnt,0.0,0.0,0.0,1.0,False
+CWE Flag Count,0.0,0.0,0.0,1.0,False
+ECE Flag Cnt,0.0,0.0,0.0,1.0,False
+Down/Up Ratio,0.0,0.0,0.0,311.0,False
+Pkt Size Avg,0.0,0.0,0.0,17478.40769,False
+Fwd Seg Size Avg,0.0,0.0,0.0,16529.3138401559,False
+Bwd Seg Size Avg,0.0,0.0,0.0,33879.28358,False
+Fwd Byts/b Avg,0.0,0.0,0.0,0.0,True
+Fwd Pkts/b Avg,0.0,0.0,0.0,0.0,True
+Fwd Blk Rate Avg,0.0,0.0,0.0,0.0,True
+Bwd Byts/b Avg,0.0,0.0,0.0,0.0,True
+Bwd Pkts/b Avg,0.0,0.0,0.0,0.0,True
+Bwd Blk Rate Avg,0.0,0.0,0.0,0.0,True
+Subflow Fwd Pkts,0.0,0.0,1.0,309629.0,False
+Subflow Fwd Byts,0.0,0.0,0.0,144391846.0,False
+Subflow Bwd Pkts,0.0,0.0,0.0,291922.0,False
+Subflow Bwd Byts,0.0,0.0,0.0,655453030.0,False
+Init Fwd Win Byts,0.0,0.0,-1.0,65535.0,False
+Init Bwd Win Byts,0.0,0.0,-1.0,65535.0,False
+Fwd Act Data Pkts,0.0,0.0,0.0,309628.0,False
+Fwd Seg Size Min,0.0,0.0,-536870661.0,138.0,False
+Active Mean,0.0,0.0,0.0,114000000.0,False
+Active Std,0.0,0.0,0.0,75232413.85230836,False
+Active Max,0.0,0.0,0.0,114000000.0,False
+Active Min,0.0,0.0,0.0,114000000.0,False
+Idle Mean,0.0,0.0,0.0,395571421052.631,False
+Idle Std,0.0,0.0,0.0,262247866338.599,False
+Idle Max,0.0,0.0,0.0,979781000000.0,False
+Idle Min,0.0,0.0,0.0,239934000000.0,False

@@ -1,0 +1,9 @@
+task,split,source,records,features,classes
+Binary,train,2017,98432,77,2
+Binary,validation,2017,21093,77,2
+Binary,within_test,2017,21093,77,2
+Binary,cross_test,2018,862571,77,2
+Multiclass,train,2017,94941,77,7
+Multiclass,validation,2017,20345,77,7
+Multiclass,within_test,2017,20345,77,7
+Multiclass,cross_test,2018,862571,77,7

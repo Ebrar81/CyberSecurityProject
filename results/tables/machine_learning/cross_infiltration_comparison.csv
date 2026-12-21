@@ -1,0 +1,17 @@
+model,evaluation,attack_family,precision,recall,f1_score,support
+Logistic Regression,2017 Within-Dataset,Infiltration,0.03496503496503497,0.8333333333333334,0.06711409395973154,6
+Logistic Regression,2018 Cross-Dataset,Infiltration,0.05382619974059663,0.018837948252383115,0.027908540685944856,8812
+Decision Tree,2017 Within-Dataset,Infiltration,1.0,1.0,1.0,6
+Decision Tree,2018 Cross-Dataset,Infiltration,0.5,0.00022696323195642307,0.00045372050816696913,8812
+Random Forest,2017 Within-Dataset,Infiltration,1.0,0.6666666666666666,0.8,6
+Random Forest,2018 Cross-Dataset,Infiltration,0.2222222222222222,0.00022696323195642307,0.00045346332615349736,8812
+LightGBM,2017 Within-Dataset,Infiltration,1.0,0.5,0.6666666666666666,6
+LightGBM,2018 Cross-Dataset,Infiltration,0.00641025641025641,0.00011348161597821153,0.00022301516503122213,8812
+XGBoost,2017 Within-Dataset,Infiltration,1.0,0.6666666666666666,0.8,6
+XGBoost,2018 Cross-Dataset,Infiltration,0.0,0.0,0.0,8812
+Optimized Random Forest,2017 Within-Dataset,Infiltration,1.0,0.6666666666666666,0.8,6
+Optimized Random Forest,2018 Cross-Dataset,Infiltration,0.25,0.00011348161597821153,0.00022686025408348456,8812
+Weighted LightGBM,2017 Within-Dataset,Infiltration,1.0,0.6666666666666666,0.8,6
+Weighted LightGBM,2018 Cross-Dataset,Infiltration,0.0335195530726257,0.0006808896958692692,0.001334668001334668,8812
+Weighted XGBoost,2017 Within-Dataset,Infiltration,1.0,0.8333333333333334,0.9090909090909091,6
+Weighted XGBoost,2018 Cross-Dataset,Infiltration,0.0,0.0,0.0,8812
