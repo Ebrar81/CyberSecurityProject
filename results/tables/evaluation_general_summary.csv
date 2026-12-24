@@ -1,0 +1,13 @@
+﻿Analiz,Ölçüt,Sonuç
+Kümeleme,İncelenen kayıt sayısı,1000000.0
+Kümeleme,Karşılaştırılan algoritma sayısı,3.0
+Kümeleme,En yüksek Silhouette,0.8203
+Kümeleme,En düşük Davies-Bouldin,0.3124
+Kümeleme,K=3 saldırı ailesi ARI,0.0583
+Kümeleme,K=3 saldırı ailesi NMI,0.0404
+Birliktelik Kuralları,İncelenen kayıt sayısı,1000000.0
+Birliktelik Kuralları,Sık öğe kümesi sayısı,4196.0
+Birliktelik Kuralları,Üretilen toplam kural,10397.0
+Birliktelik Kuralları,Nihai saldırı kuralı,77.0
+Birliktelik Kuralları,Ortak pozitif birliktelik,28.0
+Birliktelik Kuralları,Ortak kural oranı (%),36.36363636363637
