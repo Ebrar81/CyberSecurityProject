@@ -1,0 +1,8 @@
+﻿experiment,model,stage,threshold,tn,fp,fn,tp,false_positive_rate,false_negative_rate,total_errors
+Advanced Models,LightGBM,Default,0.5,127055,77,1325,22023,0.0006056696976371016,0.056750042830221004,1402
+Advanced Models,XGBoost,Default,0.5,127052,80,1323,22025,0.0006292672183242614,0.05666438238821312,1403
+Random Forest Experiments,Hiperparametre Optimizasyonu,Hiperparametre Optimizasyonu,0.5,126981,151,1343,22005,0.0011877418745870434,0.05752098680829193,1494
+Advanced Models,XGBoost,Threshold Optimized,0.29,126656,476,1073,22275,0.003744139949029355,0.045956827137228026,1549
+Advanced Models,LightGBM,Threshold Optimized,0.28,126585,547,1047,22301,0.004302614605292137,0.044843241391125575,1594
+Random Forest Experiments,Karar Eşiği Optimizasyonu,Karar Eşiği Optimizasyonu,0.25,126168,964,1081,22267,0.00758266998080735,0.04629946890525955,2045
+Random Forest Experiments,Başlangıç Random Forest,Başlangıç Random Forest,0.5,126168,964,1091,22257,0.00758266998080735,0.04672777111529895,2055

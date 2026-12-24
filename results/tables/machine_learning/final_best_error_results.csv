@@ -1,0 +1,6 @@
+﻿metric,model,stage,threshold,value
+fp,LightGBM,Default,0.5,77.0
+fn,LightGBM,Threshold Optimized,0.28,1047.0
+total_errors,LightGBM,Default,0.5,1402.0
+false_positive_rate,LightGBM,Default,0.5,0.0006056696976371016
+false_negative_rate,LightGBM,Threshold Optimized,0.28,0.044843241391125575

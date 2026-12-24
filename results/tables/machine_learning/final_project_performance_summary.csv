@@ -1,0 +1,8 @@
+﻿experiment,model,stage,metric,score,percentage
+Karma veri - İkili sınıflandırma,LightGBM,Advanced / Default,f1_score,0.9691515578243267,96.91515578243268
+Karma veri - Çok sınıflı sınıflandırma,LightGBM,Cost Sensitive,macro_f1,0.9107730060225209,91.07730060225208
+Infiltration saldırı tespiti,LightGBM,Cost Sensitive,infiltration_f1,0.3048780487804878,30.48780487804878
+Binary 2017 → 2018,LightGBM,Cross-Dataset,f1_score,0.3513504975517296,35.13504975517296
+Binary 2018 → 2017,LightGBM,Cross-Dataset,f1_score,0.6511831300714251,65.11831300714252
+Multiclass 2017 → 2018,Decision Tree,Cross-Dataset,macro_f1,0.37376004298547866,37.37600429854787
+Multiclass 2018 → 2017,Decision Tree,Cross-Dataset,macro_f1,0.3444861907753524,34.44861907753524

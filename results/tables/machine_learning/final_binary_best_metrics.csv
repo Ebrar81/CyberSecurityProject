@@ -1,0 +1,7 @@
+﻿metric,model,stage,value,percentage
+accuracy,LightGBM,Advanced / Default,0.9906831472620946,99.06831472620946
+precision,LightGBM,Advanced / Default,0.9965158371040724,99.65158371040724
+recall,Decision Tree,Baseline,0.9580692136371424,95.80692136371424
+f1_score,LightGBM,Advanced / Default,0.9691515578243267,96.91515578243268
+balanced_accuracy,LightGBM,Advanced / Threshold Optimized,0.9754270720017911,97.54270720017911
+roc_auc,LightGBM,Advanced / Default,0.9921498306417355,99.21498306417355

@@ -1,0 +1,8 @@
+﻿metric,model,stage,value,percentage
+accuracy,LightGBM,Advanced / Advanced,0.9900186071238702,99.00186071238703
+macro_precision,LightGBM,Advanced / Advanced,0.9330232954050336,93.30232954050337
+macro_recall,Decision Tree,Baseline,0.9336592314918631,93.36592314918632
+macro_f1,LightGBM,Cost Sensitive,0.9107730060225209,91.07730060225208
+weighted_f1,LightGBM,Cost Sensitive,0.9873913993684595,98.73913993684596
+balanced_accuracy,Decision Tree,Baseline,0.9336592314918631,93.36592314918632
+roc_auc_macro,LightGBM,Advanced / Advanced,0.9866881860458943,98.66881860458943
