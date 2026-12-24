@@ -1,0 +1,4 @@
+model,roc_auc
+Random Forest,0.9907888509467397
+Decision Tree,0.9850467862319481
+Logistic Regression,0.9385402764048979
