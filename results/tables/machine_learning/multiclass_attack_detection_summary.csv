@@ -1,0 +1,4 @@
+model,test_count,correct_family,wrong_attack_family,predicted_as_benign,attack_detection_rate,correct_family_rate
+Decision Tree,23348,22924,159,265,0.9886499914339558,0.9818399862943292
+Logistic Regression,23348,21613,1329,406,0.9826109302724002,0.9256895665581635
+Random Forest,23348,22450,161,737,0.9684341271200959,0.9615384615384616

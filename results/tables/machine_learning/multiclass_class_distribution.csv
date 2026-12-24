@@ -1,0 +1,10 @@
+class_id,attack_family,train,validation,test,total
+0,Benign,593277,127129,127132,847538
+1,Bot,11542,2473,2474,16489
+2,Brute Force,6717,1439,1440,9596
+3,DDoS,52785,11311,11311,75407
+4,DoS,26877,5759,5760,38396
+5,Heartbleed,8,2,1,11
+6,Infiltration,6193,1328,1327,8848
+7,PortScan,3483,747,746,4976
+8,Web Attack,1350,289,289,1928

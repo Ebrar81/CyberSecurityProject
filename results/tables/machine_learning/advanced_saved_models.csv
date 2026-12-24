@@ -1,0 +1,5 @@
+model,task,file,size_mb,verified
+LightGBM,binary,advanced_binary_lightgbm.joblib,0.8805913925170898,True
+XGBoost,binary,advanced_binary_xgboost.joblib,0.8381872177124023,True
+LightGBM,multiclass,advanced_multiclass_lightgbm.joblib,5.4369401931762695,True
+XGBoost,multiclass,advanced_multiclass_xgboost.joblib,2.9108400344848633,True

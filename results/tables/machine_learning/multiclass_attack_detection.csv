@@ -1,0 +1,25 @@
+model,attack_family,test_count,correct_family,wrong_attack_family,predicted_as_benign,missed_attack_rate
+Logistic Regression,Bot,2474,2334,49,91,0.036782538399353276
+Logistic Regression,Brute Force,1440,1436,4,0,0.0
+Logistic Regression,DDoS,11311,10624,687,0,0.0
+Logistic Regression,DoS,5760,5440,302,18,0.003125
+Logistic Regression,Heartbleed,1,1,0,0,0.0
+Logistic Regression,Infiltration,1327,772,260,295,0.22230595327807084
+Logistic Regression,PortScan,746,739,7,0,0.0
+Logistic Regression,Web Attack,289,267,20,2,0.006920415224913495
+Decision Tree,Bot,2474,2469,1,4,0.0016168148746968471
+Decision Tree,Brute Force,1440,1438,2,0,0.0
+Decision Tree,DDoS,11311,11301,5,5,0.0004420475643179206
+Decision Tree,DoS,5760,5612,145,3,0.0005208333333333333
+Decision Tree,Heartbleed,1,1,0,0,0.0
+Decision Tree,Infiltration,1327,1078,0,249,0.18764129615674455
+Decision Tree,PortScan,746,741,3,2,0.002680965147453083
+Decision Tree,Web Attack,289,284,3,2,0.006920415224913495
+Random Forest,Bot,2474,2465,0,9,0.003637833468067906
+Random Forest,Brute Force,1440,1439,1,0,0.0
+Random Forest,DDoS,11311,11308,1,2,0.00017681902572716824
+Random Forest,DoS,5760,5606,152,2,0.00034722222222222224
+Random Forest,Heartbleed,1,1,0,0,0.0
+Random Forest,Infiltration,1327,606,4,717,0.5403165033911078
+Random Forest,PortScan,746,743,2,1,0.0013404825737265416
+Random Forest,Web Attack,289,282,1,6,0.020761245674740483

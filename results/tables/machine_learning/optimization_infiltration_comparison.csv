@@ -1,0 +1,2 @@
+attack_family,precision_baseline,recall_baseline,f1_score_baseline,support_baseline,precision_optimized,recall_optimized,f1_score_optimized,support_optimized,f1_difference_pp
+Infiltration,0.047619047619047616,0.4566691785983421,0.08624492990820465,1327,0.1828358208955224,0.2215523737754333,0.20034071550255536,1327,11.40957855943507

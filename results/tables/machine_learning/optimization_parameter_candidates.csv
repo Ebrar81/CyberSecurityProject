@@ -1,0 +1,7 @@
+candidate,n_estimators,max_depth,min_samples_split,min_samples_leaf,max_features,max_samples,class_weight,random_state,n_jobs
+RF_01_Baseline,100,20,10,5,sqrt,0.6,balanced_subsample,42,2
+RF_02_No_Class_Weight,100,20,10,5,sqrt,0.6,,42,2
+RF_03_Balanced,100,20,10,5,sqrt,0.6,balanced,42,2
+RF_04_Deeper_Trees,100,30,5,2,sqrt,0.6,balanced_subsample,42,2
+RF_05_More_Trees,150,30,10,5,sqrt,0.8,balanced_subsample,42,2
+RF_06_Moderate_Weight,100,30,10,2,log2,0.6,,42,2

@@ -1,0 +1,244 @@
+model,actual_class,predicted_class,count
+Logistic Regression,Benign,Benign,58067
+Logistic Regression,Benign,Bot,2394
+Logistic Regression,Benign,Brute Force,288
+Logistic Regression,Benign,DDoS,774
+Logistic Regression,Benign,DoS,4715
+Logistic Regression,Benign,Heartbleed,1
+Logistic Regression,Benign,Infiltration,54534
+Logistic Regression,Benign,PortScan,1035
+Logistic Regression,Benign,Web Attack,5324
+Logistic Regression,Bot,Benign,91
+Logistic Regression,Bot,Bot,2334
+Logistic Regression,Bot,Brute Force,0
+Logistic Regression,Bot,DDoS,0
+Logistic Regression,Bot,DoS,0
+Logistic Regression,Bot,Heartbleed,0
+Logistic Regression,Bot,Infiltration,14
+Logistic Regression,Bot,PortScan,35
+Logistic Regression,Bot,Web Attack,0
+Logistic Regression,Brute Force,Benign,0
+Logistic Regression,Brute Force,Bot,0
+Logistic Regression,Brute Force,Brute Force,1436
+Logistic Regression,Brute Force,DDoS,0
+Logistic Regression,Brute Force,DoS,1
+Logistic Regression,Brute Force,Heartbleed,0
+Logistic Regression,Brute Force,Infiltration,0
+Logistic Regression,Brute Force,PortScan,0
+Logistic Regression,Brute Force,Web Attack,3
+Logistic Regression,DDoS,Benign,0
+Logistic Regression,DDoS,Bot,0
+Logistic Regression,DDoS,Brute Force,0
+Logistic Regression,DDoS,DDoS,10624
+Logistic Regression,DDoS,DoS,686
+Logistic Regression,DDoS,Heartbleed,0
+Logistic Regression,DDoS,Infiltration,0
+Logistic Regression,DDoS,PortScan,0
+Logistic Regression,DDoS,Web Attack,1
+Logistic Regression,DoS,Benign,18
+Logistic Regression,DoS,Bot,0
+Logistic Regression,DoS,Brute Force,153
+Logistic Regression,DoS,DDoS,70
+Logistic Regression,DoS,DoS,5440
+Logistic Regression,DoS,Heartbleed,1
+Logistic Regression,DoS,Infiltration,3
+Logistic Regression,DoS,PortScan,2
+Logistic Regression,DoS,Web Attack,73
+Logistic Regression,Heartbleed,Benign,0
+Logistic Regression,Heartbleed,Bot,0
+Logistic Regression,Heartbleed,Brute Force,0
+Logistic Regression,Heartbleed,DDoS,0
+Logistic Regression,Heartbleed,DoS,0
+Logistic Regression,Heartbleed,Heartbleed,1
+Logistic Regression,Heartbleed,Infiltration,0
+Logistic Regression,Heartbleed,PortScan,0
+Logistic Regression,Heartbleed,Web Attack,0
+Logistic Regression,Infiltration,Benign,295
+Logistic Regression,Infiltration,Bot,30
+Logistic Regression,Infiltration,Brute Force,10
+Logistic Regression,Infiltration,DDoS,7
+Logistic Regression,Infiltration,DoS,33
+Logistic Regression,Infiltration,Heartbleed,0
+Logistic Regression,Infiltration,Infiltration,772
+Logistic Regression,Infiltration,PortScan,148
+Logistic Regression,Infiltration,Web Attack,32
+Logistic Regression,PortScan,Benign,0
+Logistic Regression,PortScan,Bot,0
+Logistic Regression,PortScan,Brute Force,0
+Logistic Regression,PortScan,DDoS,2
+Logistic Regression,PortScan,DoS,1
+Logistic Regression,PortScan,Heartbleed,0
+Logistic Regression,PortScan,Infiltration,3
+Logistic Regression,PortScan,PortScan,739
+Logistic Regression,PortScan,Web Attack,1
+Logistic Regression,Web Attack,Benign,2
+Logistic Regression,Web Attack,Bot,0
+Logistic Regression,Web Attack,Brute Force,0
+Logistic Regression,Web Attack,DDoS,0
+Logistic Regression,Web Attack,DoS,19
+Logistic Regression,Web Attack,Heartbleed,0
+Logistic Regression,Web Attack,Infiltration,1
+Logistic Regression,Web Attack,PortScan,0
+Logistic Regression,Web Attack,Web Attack,267
+Decision Tree,Benign,Benign,81945
+Decision Tree,Benign,Bot,21
+Decision Tree,Benign,Brute Force,3
+Decision Tree,Benign,DDoS,70
+Decision Tree,Benign,DoS,46
+Decision Tree,Benign,Heartbleed,0
+Decision Tree,Benign,Infiltration,44957
+Decision Tree,Benign,PortScan,15
+Decision Tree,Benign,Web Attack,75
+Decision Tree,Bot,Benign,4
+Decision Tree,Bot,Bot,2469
+Decision Tree,Bot,Brute Force,0
+Decision Tree,Bot,DDoS,0
+Decision Tree,Bot,DoS,0
+Decision Tree,Bot,Heartbleed,0
+Decision Tree,Bot,Infiltration,1
+Decision Tree,Bot,PortScan,0
+Decision Tree,Bot,Web Attack,0
+Decision Tree,Brute Force,Benign,0
+Decision Tree,Brute Force,Bot,0
+Decision Tree,Brute Force,Brute Force,1438
+Decision Tree,Brute Force,DDoS,0
+Decision Tree,Brute Force,DoS,2
+Decision Tree,Brute Force,Heartbleed,0
+Decision Tree,Brute Force,Infiltration,0
+Decision Tree,Brute Force,PortScan,0
+Decision Tree,Brute Force,Web Attack,0
+Decision Tree,DDoS,Benign,5
+Decision Tree,DDoS,Bot,0
+Decision Tree,DDoS,Brute Force,0
+Decision Tree,DDoS,DDoS,11301
+Decision Tree,DDoS,DoS,0
+Decision Tree,DDoS,Heartbleed,0
+Decision Tree,DDoS,Infiltration,0
+Decision Tree,DDoS,PortScan,0
+Decision Tree,DDoS,Web Attack,5
+Decision Tree,DoS,Benign,3
+Decision Tree,DoS,Bot,0
+Decision Tree,DoS,Brute Force,142
+Decision Tree,DoS,DDoS,0
+Decision Tree,DoS,DoS,5612
+Decision Tree,DoS,Heartbleed,0
+Decision Tree,DoS,Infiltration,0
+Decision Tree,DoS,PortScan,1
+Decision Tree,DoS,Web Attack,2
+Decision Tree,Heartbleed,Benign,0
+Decision Tree,Heartbleed,Bot,0
+Decision Tree,Heartbleed,Brute Force,0
+Decision Tree,Heartbleed,DDoS,0
+Decision Tree,Heartbleed,DoS,0
+Decision Tree,Heartbleed,Heartbleed,1
+Decision Tree,Heartbleed,Infiltration,0
+Decision Tree,Heartbleed,PortScan,0
+Decision Tree,Heartbleed,Web Attack,0
+Decision Tree,Infiltration,Benign,249
+Decision Tree,Infiltration,Bot,0
+Decision Tree,Infiltration,Brute Force,0
+Decision Tree,Infiltration,DDoS,0
+Decision Tree,Infiltration,DoS,0
+Decision Tree,Infiltration,Heartbleed,0
+Decision Tree,Infiltration,Infiltration,1078
+Decision Tree,Infiltration,PortScan,0
+Decision Tree,Infiltration,Web Attack,0
+Decision Tree,PortScan,Benign,2
+Decision Tree,PortScan,Bot,0
+Decision Tree,PortScan,Brute Force,0
+Decision Tree,PortScan,DDoS,0
+Decision Tree,PortScan,DoS,3
+Decision Tree,PortScan,Heartbleed,0
+Decision Tree,PortScan,Infiltration,0
+Decision Tree,PortScan,PortScan,741
+Decision Tree,PortScan,Web Attack,0
+Decision Tree,Web Attack,Benign,2
+Decision Tree,Web Attack,Bot,0
+Decision Tree,Web Attack,Brute Force,0
+Decision Tree,Web Attack,DDoS,0
+Decision Tree,Web Attack,DoS,1
+Decision Tree,Web Attack,Heartbleed,0
+Decision Tree,Web Attack,Infiltration,2
+Decision Tree,Web Attack,PortScan,0
+Decision Tree,Web Attack,Web Attack,284
+Random Forest,Benign,Benign,114753
+Random Forest,Benign,Bot,37
+Random Forest,Benign,Brute Force,5
+Random Forest,Benign,DDoS,97
+Random Forest,Benign,DoS,49
+Random Forest,Benign,Heartbleed,0
+Random Forest,Benign,Infiltration,12120
+Random Forest,Benign,PortScan,11
+Random Forest,Benign,Web Attack,60
+Random Forest,Bot,Benign,9
+Random Forest,Bot,Bot,2465
+Random Forest,Bot,Brute Force,0
+Random Forest,Bot,DDoS,0
+Random Forest,Bot,DoS,0
+Random Forest,Bot,Heartbleed,0
+Random Forest,Bot,Infiltration,0
+Random Forest,Bot,PortScan,0
+Random Forest,Bot,Web Attack,0
+Random Forest,Brute Force,Benign,0
+Random Forest,Brute Force,Bot,0
+Random Forest,Brute Force,Brute Force,1439
+Random Forest,Brute Force,DDoS,0
+Random Forest,Brute Force,DoS,1
+Random Forest,Brute Force,Heartbleed,0
+Random Forest,Brute Force,Infiltration,0
+Random Forest,Brute Force,PortScan,0
+Random Forest,Brute Force,Web Attack,0
+Random Forest,DDoS,Benign,2
+Random Forest,DDoS,Bot,0
+Random Forest,DDoS,Brute Force,0
+Random Forest,DDoS,DDoS,11308
+Random Forest,DDoS,DoS,0
+Random Forest,DDoS,Heartbleed,0
+Random Forest,DDoS,Infiltration,0
+Random Forest,DDoS,PortScan,0
+Random Forest,DDoS,Web Attack,1
+Random Forest,DoS,Benign,2
+Random Forest,DoS,Bot,0
+Random Forest,DoS,Brute Force,152
+Random Forest,DoS,DDoS,0
+Random Forest,DoS,DoS,5606
+Random Forest,DoS,Heartbleed,0
+Random Forest,DoS,Infiltration,0
+Random Forest,DoS,PortScan,0
+Random Forest,DoS,Web Attack,0
+Random Forest,Heartbleed,Benign,0
+Random Forest,Heartbleed,Bot,0
+Random Forest,Heartbleed,Brute Force,0
+Random Forest,Heartbleed,DDoS,0
+Random Forest,Heartbleed,DoS,0
+Random Forest,Heartbleed,Heartbleed,1
+Random Forest,Heartbleed,Infiltration,0
+Random Forest,Heartbleed,PortScan,0
+Random Forest,Heartbleed,Web Attack,0
+Random Forest,Infiltration,Benign,717
+Random Forest,Infiltration,Bot,0
+Random Forest,Infiltration,Brute Force,0
+Random Forest,Infiltration,DDoS,4
+Random Forest,Infiltration,DoS,0
+Random Forest,Infiltration,Heartbleed,0
+Random Forest,Infiltration,Infiltration,606
+Random Forest,Infiltration,PortScan,0
+Random Forest,Infiltration,Web Attack,0
+Random Forest,PortScan,Benign,1
+Random Forest,PortScan,Bot,0
+Random Forest,PortScan,Brute Force,0
+Random Forest,PortScan,DDoS,0
+Random Forest,PortScan,DoS,2
+Random Forest,PortScan,Heartbleed,0
+Random Forest,PortScan,Infiltration,0
+Random Forest,PortScan,PortScan,743
+Random Forest,PortScan,Web Attack,0
+Random Forest,Web Attack,Benign,6
+Random Forest,Web Attack,Bot,0
+Random Forest,Web Attack,Brute Force,0
+Random Forest,Web Attack,DDoS,1
+Random Forest,Web Attack,DoS,0
+Random Forest,Web Attack,Heartbleed,0
+Random Forest,Web Attack,Infiltration,0
+Random Forest,Web Attack,PortScan,0
+Random Forest,Web Attack,Web Attack,282
